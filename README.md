@@ -103,9 +103,3 @@ EMI_Store/
 
 ---
 
-## 📜 License
-Distributed under the **MIT License**.
-
----
-
-Built with ❤️ for a seamless shopping experience.
